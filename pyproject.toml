@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phantom-tt"
+version = "0.1.0"
+description = "A simple CLI for Phantom-tt"
+requires-python = ">=3.8"
+
+[project.scripts]
+phantom-tt = "phantom_tt.cli:main"
